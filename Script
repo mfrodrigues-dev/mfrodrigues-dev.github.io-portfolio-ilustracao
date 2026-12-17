@@ -1,0 +1,8 @@
+portfolio-ilustracao/
+├── index.html
+├── style.css
+├── script.js
+└── assets/
+    ├── obra-01.jpg
+    ├── obra-02.jpg
+    └── ... demais imagens
